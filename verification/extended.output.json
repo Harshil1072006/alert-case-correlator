@@ -1,0 +1,51 @@
+{
+  "cases": [
+    {
+      "asset": "fictional-srv",
+      "case_id": "case-369bdbf2c095240e",
+      "evidence": [
+        {
+          "event_id": "b",
+          "rule": "AUTH-ERROR",
+          "severity": "high",
+          "source": "collector-b",
+          "timestamp_utc": "2027-01-02T00:03:00+00:00"
+        },
+        {
+          "event_id": "a",
+          "rule": "AUTH-RATE",
+          "severity": "medium",
+          "source": "collector-a",
+          "timestamp_utc": "2027-01-02T00:04:00+00:00"
+        },
+        {
+          "event_id": "d",
+          "rule": "AUTH-RATE",
+          "severity": "low",
+          "source": "collector-a",
+          "timestamp_utc": "2027-01-02T00:06:00+00:00"
+        }
+      ],
+      "family": "Identity",
+      "first_seen": "2027-01-02T00:03:00+00:00",
+      "last_seen": "2027-01-02T00:06:00+00:00",
+      "rules": [
+        "AUTH-ERROR",
+        "AUTH-RATE"
+      ],
+      "source_count": 2,
+      "triage_weight": 6
+    }
+  ],
+  "duplicates": 0,
+  "evidence_reconciled": 4,
+  "quarantined_late": [
+    {
+      "asset": "fictional-srv",
+      "event_id": "c",
+      "family": "Identity",
+      "late_by_seconds": 240.0,
+      "watermark_utc": "2027-01-02T00:04:00+00:00"
+    }
+  ]
+}

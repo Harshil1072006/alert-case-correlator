@@ -1,0 +1,48 @@
+{
+  "correlation": {
+    "idle_seconds": 120,
+    "allowed_lateness_seconds": 90,
+    "rule_families": {
+      "AUTH-RATE": "Identity",
+      "AUTH-ERROR": "Identity"
+    }
+  },
+  "alerts": [
+    {
+      "event_id": "a",
+      "asset": "fictional-srv",
+      "rule": "AUTH-RATE",
+      "source": "collector-a",
+      "severity": "medium",
+      "timestamp": "2027-01-02T00:04:00Z",
+      "ingested_at": "2027-01-02T00:04:00Z"
+    },
+    {
+      "event_id": "b",
+      "asset": "fictional-srv",
+      "rule": "AUTH-ERROR",
+      "source": "collector-b",
+      "severity": "high",
+      "timestamp": "2027-01-02T00:03:00Z",
+      "ingested_at": "2027-01-02T00:05:00Z"
+    },
+    {
+      "event_id": "c",
+      "asset": "fictional-srv",
+      "rule": "AUTH-ERROR",
+      "source": "collector-b",
+      "severity": "critical",
+      "timestamp": "2027-01-02T00:00:00Z",
+      "ingested_at": "2027-01-02T00:06:00Z"
+    },
+    {
+      "event_id": "d",
+      "asset": "fictional-srv",
+      "rule": "AUTH-RATE",
+      "source": "collector-a",
+      "severity": "low",
+      "timestamp": "2027-01-02T00:06:00Z",
+      "ingested_at": "2027-01-02T00:06:00Z"
+    }
+  ]
+}

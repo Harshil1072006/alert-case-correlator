@@ -1,0 +1,29 @@
+{
+  "idle_seconds": 300,
+  "alerts": [
+    {
+      "event_id": "e3",
+      "timestamp": "2027-01-01T00:12:00Z",
+      "asset": "lab-ws-01",
+      "rule": "LAB-NOTICE"
+    },
+    {
+      "event_id": "e1",
+      "timestamp": "2027-01-01T00:01:00Z",
+      "asset": "lab-ws-01",
+      "rule": "LAB-NOTICE"
+    },
+    {
+      "event_id": "e2",
+      "timestamp": "2027-01-01T00:06:00Z",
+      "asset": "lab-ws-01",
+      "rule": "LAB-NOTICE"
+    },
+    {
+      "event_id": "e1",
+      "timestamp": "2027-01-01T00:01:00Z",
+      "asset": "lab-ws-01",
+      "rule": "LAB-NOTICE"
+    }
+  ]
+}

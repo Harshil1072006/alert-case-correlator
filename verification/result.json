@@ -1,0 +1,27 @@
+{
+  "role": "Circuvent SOC Intern",
+  "project": "alert-case-correlator",
+  "tests_passed": 9,
+  "scenarios": {
+    "demo": {
+      "fixture_sha256": "953dcd3ceded0b85948efa3ec6c07a906eab18c1282c0edeba45a1a34e121bdc",
+      "output_sha256": "bfb130b289df39b9e553ba9be3858f27ba71321da796851ccc6360a3fe38b075",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "cases",
+        "duplicates"
+      ]
+    },
+    "extended": {
+      "fixture_sha256": "a1f9f8158dca2513c71923ec2f59e688bcac6973c665d49702a802a7f25ce0a9",
+      "output_sha256": "0282722ec5c1baf1c1d64c5957c3ee97d21afb07094fe86c1acf414822bc77f7",
+      "repeat_runs_identical": true,
+      "top_level_output": [
+        "cases",
+        "duplicates",
+        "evidence_reconciled",
+        "quarantined_late"
+      ]
+    }
+  }
+}
